@@ -1,0 +1,15 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.0.2:5000
+[33mPress CTRL+C to quit[0m
+46.104.56.178 - - [27/Dec/2025 18:39:13] "GET / HTTP/1.1" 200 -
+95.2.10.145 - - [27/Dec/2025 18:40:21] "GET / HTTP/1.1" 200 -
+95.2.10.145 - - [27/Dec/2025 18:40:39] "GET / HTTP/1.1" 200 -
+46.104.56.178 - - [27/Dec/2025 18:42:37] code 400, message Bad request version ('\x84¦ØÁ¯ÿ\x8eDî[jd\x8eð;(Ì\x94\x04ÅK_RG`Ê¢æß>\x9fy\x00*\x9a\x9a\x13\x01\x13\x02\x13\x03À,À+Ì©À0À/Ì¨À')
+46.104.56.178 - - [27/Dec/2025 18:42:37] "[31m[1m\x16\x03\x01\x02\x00\x01\x00\x01ü\x03\x03\x97j­§jGR¼\x18A_)û\x97oúÁÌt¬'\x01=±Kº;Y\x1d\x94ÛÏ \x84¦ØÁ¯ÿ\x8eDî[jd\x8eð;(Ì\x94\x04ÅK_RG`Ê¢æß>\x9fy\x00*\x9a\x9a\x13\x01\x13\x02\x13\x03À,À+Ì©À0À/Ì¨À[0m" 400 -
+46.104.56.178 - - [27/Dec/2025 18:43:04] "GET / HTTP/1.1" 200 -
+31.142.217.47 - - [27/Dec/2025 18:44:32] "GET / HTTP/1.1" 200 -
+31.142.217.47 - - [27/Dec/2025 18:44:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -

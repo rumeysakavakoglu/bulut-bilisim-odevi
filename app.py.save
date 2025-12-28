@@ -1,0 +1,24 @@
+
+    html_content = f"
+    <html        <head>
+   <title>ISE 4 Bilisim Odevi</title>
+            <meta charset="utf-8        </head>
+        <body st: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; backgrou>
+            <di style="background: white; width: 60%; margin: auto; padding: 40px; border-radius: 15px; box-sh>          <h1 style="color: #34a853;">🚀 Uygulama Başarıyla Dağıtıldı</h1>
+                <p style="font-size: 1.2em; color: #5f6368;">Bu proje, <b>Google Cloud Platform (GCP)</b> üzeri>
+              <hr style="border: 0; border-top: 1px solid #eee; margi
+         <div style="text-align: left; display: inline-block;"
+                   <p><b>📍 Sunucu Bölgesi:</b> us-central1 (owa)</p>
+                    <p><b>🖥️ Sunucu Adı:</b> {hostname}</p>
+                   <p><b>⏰ Güncel>
+                ><b>✅ Durum:</b> Aktif / Yayında</p>
+                </div
+         hostname = socket.gethostname(
+    html_content = f"
+    <html        <head>
+   <title>ISE 4 Bilisim Odevi</title>
+            <meta charset="utf-8        </head>
+        <body st: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; backgrou>
+            <di style="background: white; width: 60%; margin: auto; padding: 40px; border-radius: 15px; box-sh>>
+                <p style="font-size: 1.2em; color: #5f6368;">Bu proje, <b>Google Cloud Platform (GCP)</b> üzeri>
+             
